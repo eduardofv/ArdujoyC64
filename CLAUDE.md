@@ -45,8 +45,8 @@ ArdujoyC64/
 
 ## Current Status
 - Firmware supports both ATtiny84 and ATmega328P
-- Directional inputs working
-- Fire button implementation commented out (line 87 in ArdujoyC64.ino)
+- Directional inputs fully working
+- Fire button implementation fully functional and enabled
 - Hardware design completed in KiCAD
 - 3D enclosure designs available
 

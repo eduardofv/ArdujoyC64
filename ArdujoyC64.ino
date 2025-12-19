@@ -82,6 +82,6 @@ void loop() {
   Serial.println();
 #endif
 
-  // Fire button is currently disabled - uncomment to enable
-  // set_joystick(JOY_FIRE, rf, JOY_DIR_HIGH);
+  // Process fire button input
+  set_joystick(JOY_FIRE, rf, JOY_DIR_HIGH);
 }

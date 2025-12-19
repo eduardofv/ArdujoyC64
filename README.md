@@ -18,8 +18,9 @@ Most Arduino joystick adapter projects convert **vintage → modern** (retro joy
 
 - **Direction**: Modern analog joystick → C64/Atari (not the typical vintage → USB direction)
 - Compatible with ATtiny84 and Arduino (ATmega328P) microcontrollers
-- Reads 2-axis analog joystick input from standard modules
-- Converts analog signals to digital outputs for DB9 port
+- Reads 2-axis analog joystick input (X, Y axes)
+- Reads analog fire button input
+- Converts all analog signals to digital outputs for DB9 port (5 directions + fire)
 - Proper high-impedance interface for C64/Atari systems
 - Adjustable sensitivity thresholds
 - Serial debugging support (ATmega328P only)
@@ -127,10 +128,10 @@ The direction pins **must be set to INPUT mode** (not OUTPUT HIGH) to achieve tr
 
 ## Known Issues / TODO
 
-- Fire button functionality currently commented out
 - Consider adding deadzone handling for center position
 - Add calibration routine
 - EEPROM storage for custom threshold values
+- Test fire button threshold sensitivity and adjust if needed
 
 ## References
 
