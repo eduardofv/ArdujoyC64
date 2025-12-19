@@ -1,7 +1,7 @@
 # Ardujoy_64 - Project Context for Claude
 
 ## Project Overview
-This is a hardware interface project that converts modern analog joystick input to the digital format required by classic Commodore 64 and Atari systems via a DB9 port.
+This is a hardware interface project that converts **modern analog joystick input TO classic Commodore 64 and Atari systems** via a DB9 port. Unlike most Arduino joystick adapter projects (which convert vintage joysticks to USB for modern computers), this project goes the opposite direction - allowing modern analog joysticks to work with vintage computers.
 
 ## Architecture
 

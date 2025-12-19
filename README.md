@@ -1,19 +1,29 @@
 # Ardujoy_64
 
-Analog Joystick to Commodore 64/Atari Digital Joystick Adapter
+## Modern Analog Joystick → Commodore 64/Atari Adapter
+
+**Convert modern analog joysticks TO work with vintage C64 and Atari systems**
 
 ## Overview
 
-Ardujoy_64 is a hardware interface that allows you to use modern analog joystick modules with classic Commodore 64 and Atari computers. The adapter reads analog input from a standard joystick module and converts it to the digital format expected by the DB9 joystick port.
+Ardujoy_64 is a hardware interface that allows you to use **modern analog joystick modules with classic Commodore 64 and Atari computers**. The adapter reads analog input from a standard joystick module and converts it to the digital format expected by the DB9 joystick port.
+
+Unlike most Arduino joystick adapters (which convert vintage joysticks to USB), this project goes **from modern TO vintage** - bringing modern analog control to classic 8-bit computers.
+
+## What Makes This Project Unique
+
+Most Arduino joystick adapter projects convert **vintage → modern** (retro joysticks to USB). This project does the opposite: **modern → vintage**, allowing you to use inexpensive, readily-available analog joystick modules with your classic Commodore 64 or Atari computer.
 
 ## Features
 
+- **Direction**: Modern analog joystick → C64/Atari (not the typical vintage → USB direction)
 - Compatible with ATtiny84 and Arduino (ATmega328P) microcontrollers
-- Reads 2-axis analog joystick input
+- Reads 2-axis analog joystick input from standard modules
 - Converts analog signals to digital outputs for DB9 port
 - Proper high-impedance interface for C64/Atari systems
 - Adjustable sensitivity thresholds
 - Serial debugging support (ATmega328P only)
+- ATtiny84 version can be powered directly from the C64 port
 
 ## Hardware Requirements
 
