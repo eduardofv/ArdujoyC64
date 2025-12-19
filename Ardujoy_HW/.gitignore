@@ -1,0 +1,67 @@
+# KiCad Project .gitignore
+
+# Temporary files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.sch-bak
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+fp-info-cache
+*.net
+
+# Auto-generated files
+*-cache.lib
+*.dsn
+*.ses
+*.csv
+
+# Backup files
+*~
+_autosave-*
+*.tmp
+*-bak
+*.bak
+*.backup
+
+# Gerber and drill files (optional - uncomment if you don't want to track them)
+# *.gbr
+# *.gko
+# *.gtl
+# *.gto
+# *.gtp
+# *.gts
+# *.gbl
+# *.gbo
+# *.gbp
+# *.gbs
+# *.drl
+# *.pdf
+
+# BOM files (optional - uncomment if auto-generated)
+# *bom*.csv
+# *bom*.xml
+
+# 3D model cache
+*.wrl.cache
+*.step.cache
+
+# Project-specific libraries cache
+*.kicad_dru
+*.kicad_pro-bak
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
