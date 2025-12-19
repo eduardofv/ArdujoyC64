@@ -1,4 +1,4 @@
-# Ardujoy_64 - Project Context for Claude
+# ArdujoyC64 - Project Context for Claude
 
 ## Project Overview
 This is a hardware interface project that converts **modern analog joystick input TO classic Commodore 64 and Atari systems** via a DB9 port. Unlike most Arduino joystick adapter projects (which convert vintage joysticks to USB for modern computers), this project goes the opposite direction - allowing modern analog joysticks to work with vintage computers.
@@ -34,8 +34,8 @@ The firmware reads analog values from the joystick and converts them to digital 
 
 ## Project Structure
 ```
-Ardujoy_64/
-├── Ardujoy_64.ino          # Main Arduino firmware
+ArdujoyC64/
+├── ArdujoyC64.ino          # Main Arduino firmware
 ├── Ardujoy_HW/             # KiCAD hardware design files
 │   ├── Ardujoy_HW.kicad_pro
 │   ├── Ardujoy_HW.kicad_sch
@@ -46,7 +46,7 @@ Ardujoy_64/
 ## Current Status
 - Firmware supports both ATtiny84 and ATmega328P
 - Directional inputs working
-- Fire button implementation commented out (line 87 in Ardujoy_64.ino)
+- Fire button implementation commented out (line 87 in ArdujoyC64.ino)
 - Hardware design completed in KiCAD
 - 3D enclosure designs available
 
