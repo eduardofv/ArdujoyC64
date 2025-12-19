@@ -132,6 +132,15 @@ The direction pins **must be set to INPUT mode** (not OUTPUT HIGH) to achieve tr
 - Add calibration routine
 - EEPROM storage for custom threshold values
 
+## References
+
+### ATtiny84 Programming
+- [Writing Sketches for ATtiny84](https://forum.arduino.cc/t/writing-sketches-for-attiny84/1274001) - Arduino Forum guide
+- [Programming ATtiny84](https://www.hackster.io/Arnov_Sharma_makes/programming-attiny84-088482) - Hackster.io tutorial
+
+### Commodore 64 Joystick Port
+- [Control Port - C64-Wiki](https://www.c64-wiki.com/wiki/Control_Port) - Complete technical specifications for the C64 joystick/control port pinout and protocol
+
 ## License
 
 Created by eduardofv
